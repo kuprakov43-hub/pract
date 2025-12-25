@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиМедикоментов" id="6b949951-8fff-49c7-b2c9-29290fa12b51" configVersion="0091092a8076854f8e6d75ab0bbf4e7300000000">
+			<Metadata name="AccumulationRegister.ОстаткиМедикоментов.Dimension.Склад" id="336cc9f7-b372-4c64-8011-03a921a659dd"/>
+			<Metadata name="AccumulationRegister.ОстаткиМедикоментов.Resource.Количество" id="62471529-4861-4275-953c-4a9ae058d277"/>
+			<Metadata name="AccumulationRegister.ОстаткиМедикоментов.Resource.Сумма" id="84188498-8dfa-47a6-9aec-bc7b3dd60789"/>
+			<Metadata name="AccumulationRegister.ОстаткиМедикоментов.Dimension.Номенклатура" id="b83399f5-94c5-4f87-aa23-25dd32c0f025"/>
+			<Metadata name="AccumulationRegister.ОстаткиМедикоментов.Dimension.Производитель" id="ef578242-bdce-4277-ac2c-2e86fadaa032"/>
+		</Metadata>
+		<Metadata name="Catalog.КатегорииМедикоментов" id="952c3ef1-0826-4cd8-a960-7afcbfe8e3db" configVersion="b07fb7203442814a8ebcf1d62073405900000000">
+			<Metadata name="Catalog.КатегорииМедикоментов.Attribute.НазваниеКатегории" id="bf9af82f-7601-4937-93e4-fcb463c079cc"/>
+		</Metadata>
+		<Metadata name="Catalog.КатегорииМедикоментов.Predefined" id="952c3ef1-0826-4cd8-a960-7afcbfe8e3db.1c" configVersion="1080ac3f85d487468fee4b5d7ae4fdf800000000"/>
+		<Metadata name="Catalog.Контрагенты" id="ea7e50e3-8d6d-428b-abac-2e185cc7faf9" configVersion="606db040c325b24fb03229e53659d26900000000">
+			<Metadata name="Catalog.Контрагенты.Attribute.НазваниеКонтрагента" id="555226c8-3bc8-44d9-8235-2f86b424cb2d"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура" id="fcaefafe-3da8-4a31-b55d-17fbe8a23438" configVersion="5bf66cc23542d645bdda27058a90973a00000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.Категория" id="130ced21-9655-4f78-8b0e-a64ac67cd4f4"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="392bca84-3414-4ce3-993d-9725259b7cc0"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.НаименованиеТовара" id="bf6a914c-2928-4ba5-bc64-b94d8bfbb51b"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Производитель" id="de0d1f2a-aead-478f-b494-f06d1fe00b07"/>
+		</Metadata>
+		<Metadata name="Catalog.Производители" id="06684b8d-38a8-4968-b8da-ed16f11281c9" configVersion="95ad3d2b3c0bce41a25041ac3093d56d00000000">
+			<Metadata name="Catalog.Производители.Attribute.НазваниеПроизводителя" id="04587f38-8467-4362-8fb6-a15b8fba01be"/>
+			<Metadata name="Catalog.Производители.Attribute.Страна" id="93f7741e-225e-4bb7-a1d1-35bf96662247"/>
+		</Metadata>
+		<Metadata name="Catalog.Склады" id="afaf1767-69e8-494b-8cd0-e5890f7ccdc3" configVersion="4523d5473b0c65469cbcee652208c90800000000">
+			<Metadata name="Catalog.Склады.Attribute.НазваниеСклада" id="18f653b9-c63e-4705-aead-3237d2ee6052"/>
+		</Metadata>
+		<Metadata name="Configuration.Конфигурация" id="18296e79-03c8-44f8-af35-607ab632cd17" configVersion="d52cee1553df7e4d94d42ea3a6aa80c900000000"/>
+		<Metadata name="Document.ПоступлениеМедикаментов" id="fa4d3be9-c2b6-4c9b-aa26-69a145d0dd52" configVersion="abe2a93d0059e94b936b9fdb3935be9500000000">
+			<Metadata name="Document.ПоступлениеМедикаментов.TabularSection.Товары.Attribute.Номенклатура" id="1fa6742d-e871-4f49-a9e6-2f4d308a3c74"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.TabularSection.Товары.Attribute.Цена" id="3ab69907-efdf-4f92-bdb5-06efb52e8b8a"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.Attribute.Склад" id="6bff9402-f7e0-40e9-8b33-5a4079a1278f"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.TabularSection.Товары" id="7650a00c-c2d3-4b57-8e0f-96cfe9ebf80c"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.Attribute.Контрагент" id="a8764eec-c94a-4006-9f18-290cf7e05092"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.Attribute.НомерНакладной" id="c633f3c4-331e-4636-9cd8-4fa81e61d29b"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.TabularSection.Товары.Attribute.Сумма" id="c7e70a73-c671-40f2-aa4f-197086732225"/>
+			<Metadata name="Document.ПоступлениеМедикаментов.TabularSection.Товары.Attribute.Количество" id="ec62e665-e854-4965-8a75-8268b9c7d4a5"/>
+		</Metadata>
+		<Metadata name="Document.РеализацияМедикаментов" id="3c85f48d-d945-4e85-acc6-86f747132450" configVersion="80ef6a7a0eb0cc43be759f502de3b24d00000000">
+			<Metadata name="Document.РеализацияМедикаментов.Attribute.Склад" id="10fdbcaa-5148-4111-b7a3-59bc3d12f2d2"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары" id="25569e37-987e-4a69-94fc-7e48f80c2807"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары.Attribute.Номенклатура" id="4ddc8fd9-aac0-4373-aa03-f44f8fd42ad7"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары.Attribute.Сумма" id="a4a388f7-cb8c-43b8-9c48-824ec85e7896"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары.Attribute.Количество" id="a65a0819-63db-4cae-bbb1-b0fad53fe30c"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары.Attribute.Производитель" id="a9326d68-fb66-4456-bcaa-1d85a53646b3"/>
+			<Metadata name="Document.РеализацияМедикаментов.Attribute.Контрагент" id="dc5740ad-e990-4b62-8acf-77febae6724a"/>
+			<Metadata name="Document.РеализацияМедикаментов.TabularSection.Товары.Attribute.Цена" id="fdc60447-e4d7-486c-b850-d6ca5fe23985"/>
+		</Metadata>
+		<Metadata name="Document.РеализацияМедикаментов.ObjectModule" id="3c85f48d-d945-4e85-acc6-86f747132450.0" configVersion="04252252a547654abd890c114b9c398700000000"/>
+		<Metadata name="Document.СписаниеМедикаментов" id="9d3ed549-7184-42ef-8107-42cf5d7ab34f" configVersion="9ecc05eb07d049468ba031f6cd3a188100000000">
+			<Metadata name="Document.СписаниеМедикаментов.Attribute.Склад" id="250b8599-e6bf-4934-9f19-5eb4b1de0340"/>
+			<Metadata name="Document.СписаниеМедикаментов.TabularSection.Товары.Attribute.Номенклатура" id="2b666e32-180f-4b2f-ba4e-24ddce34fe27"/>
+			<Metadata name="Document.СписаниеМедикаментов.TabularSection.Товары" id="38227f9f-5bf8-4f34-9f89-cee73d71f2c8"/>
+			<Metadata name="Document.СписаниеМедикаментов.TabularSection.Товары.Attribute.Количество" id="6a78d2ec-b09f-4fa1-8cee-74821f1d0e16"/>
+			<Metadata name="Document.СписаниеМедикаментов.TabularSection.Товары.Attribute.ПризнакБрака" id="c47664ed-cc80-4ca1-b442-48327f3e6446"/>
+			<Metadata name="Document.СписаниеМедикаментов.Attribute.Причина" id="f4f9dcdc-2671-4205-8933-8f4b20072ed5"/>
+		</Metadata>
+		<Metadata name="Document.СписаниеМедикаментов.ObjectModule" id="9d3ed549-7184-42ef-8107-42cf5d7ab34f.0" configVersion="2959abf51f10ae4db0ac5d9de2208d5a00000000"/>
+		<Metadata name="Language.Русский" id="3eb83f11-df9a-4265-9327-c3bd618cfa30" configVersion="85eb22d8538bec4784eee199f91b2eb200000000"/>
+		<Metadata name="Report.ОстаткиМедикаментов" id="3f1fcf2e-d9c5-4b13-9a0b-896061b50def" configVersion="0b34768556f721458246eb772b9a536e00000000"/>
+		<Metadata name="Report.ОстаткиМедикаментов.Template.ОсновнаяСхемаКомпоновкиДанных" id="8d26ec90-8924-4768-bfcb-ea038b19ce7d" configVersion="883bf5aaa29e4844af9888222af9868a00000000"/>
+		<Metadata name="Report.ОстаткиМедикаментов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="8d26ec90-8924-4768-bfcb-ea038b19ce7d.0" configVersion="02cc37ca8c15e540b409e7224ab3683f00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

@@ -1,0 +1,14 @@
+# 1C temp files
+*.cf
+*.epf
+*.erf
+*.dt
+
+# Service files
+*.log
+*.tmp
+*.bak
+
+# Local settings
+.vscode/
+.idea/

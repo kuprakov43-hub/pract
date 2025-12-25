@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="554fee4e-eb64-415b-9b7c-26da22422d19">
+		<Name>Витамины</Name>
+		<Code>000000003</Code>
+		<Description>Витамины</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="e005967c-283e-4132-86e8-81b5607c2eae">
+		<Name>Жизненно_Важные</Name>
+		<Code>000000001</Code>
+		<Description>Жизненно важные</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="01180b05-6996-403d-9440-c1055b1f3b46">
+		<Name>Профилактические</Name>
+		<Code>000000002</Code>
+		<Description>Профилактические</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
